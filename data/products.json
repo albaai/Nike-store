@@ -1,0 +1,1520 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Zoom Pegasus 41",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 109.99,
+    "image": "https://i.pinimg.com/1200x/30/9d/cb/309dcb7560c3568e63da6ec00afb5efa.jpg",
+    "variants": [
+      {
+        "id": "1-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 37,
+        "price": 109.99
+      },
+      {
+        "id": "1-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 38,
+        "price": 109.99
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nike Air Max 270",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/e0/c6/08/e0c608e44cfedb6f72696649ea18b25b.jpg",
+    "variants": [
+      {
+        "id": "2-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 41,
+        "price": 139.99
+      },
+      {
+        "id": "2-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 40,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Nike Air Force 1 Shadow",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/5d/91/8b/5d918bcce0c22bccb4da57e14c7a331c.jpg",
+    "variants": [
+      {
+        "id": "3-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 40,
+        "price": 129.99
+      },
+      {
+        "id": "3-2",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 38,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Nike React Vision",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/c1/ff/75/c1ff75ef5858a703529dbbc6c1692766.jpg",
+    "variants": [
+      {
+        "id": "4-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 40,
+        "price": 139.99
+      },
+      {
+        "id": "4-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 37,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Nike Air Max 90",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 109.99,
+    "image": "https://i.pinimg.com/736x/8b/f7/be/8bf7be07b941917579eeb8b3eda477e1.jpg",
+    "variants": [
+      {
+        "id": "5-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 39,
+        "price": 109.99
+      },
+      {
+        "id": "5-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 36,
+        "price": 109.99
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Nike Blazer Mid '77",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/736x/12/cc/5e/12cc5e19bc3a09d759d60c388a658ad6.jpg",
+    "variants": [
+      {
+        "id": "6-1",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 41,
+        "price": 119.99
+      },
+      {
+        "id": "6-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 40,
+        "price": 119.99
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Nike ZoomX Vaporfly",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/736x/f5/bc/a4/f5bca4f2253f399f5d71cd568a8c7bc1.jpg",
+    "variants": [
+      {
+        "id": "7-1",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 37,
+        "price": 129.99
+      },
+      {
+        "id": "7-2",
+        "colorName": "University Red",
+        "colorHex": "#b91c1c",
+        "size": 40,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Nike Invincible 3",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/736x/54/c2/e6/54c2e620d71849e89544e4f0e1e8bef8.jpg",
+    "variants": [
+      {
+        "id": "8-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 39,
+        "price": 139.99
+      },
+      {
+        "id": "8-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 41,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Nike Nike Dunk Low",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 109.99,
+    "image": "https://i.pinimg.com/1200x/c6/1f/d5/c61fd5984e7cd703da4fb367c23585b6.jpg",
+    "variants": [
+      {
+        "id": "9-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 36,
+        "price": 109.99
+      },
+      {
+        "id": "9-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 41,
+        "price": 109.99
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Nike Phoenix Waffle",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 109.99,
+    "image": "https://i.pinimg.com/1200x/25/53/87/255387b399842914d58fb4f961068a5d.jpg",
+    "variants": [
+      {
+        "id": "10-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 41,
+        "price": 109.99
+      },
+      {
+        "id": "10-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 37,
+        "price": 109.99
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Nike Air Huarache",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/b2/e9/94/b2e9941c583ba2b4b418282e0e069501.jpg",
+    "variants": [
+      {
+        "id": "11-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 39,
+        "price": 129.99
+      },
+      {
+        "id": "11-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 38,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Nike Vista Lite",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/e6/b5/24/e6b524e0863dc88cfad5737977d898d8.jpg",
+    "variants": [
+      {
+        "id": "12-1",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 38,
+        "price": 139.99
+      },
+      {
+        "id": "12-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 36,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Nike Court Legacy",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/ac/63/07/ac6307f9a9c861755eef10a0623a6b88.jpg",
+    "variants": [
+      {
+        "id": "13-1",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 37,
+        "price": 129.99
+      },
+      {
+        "id": "13-2",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 39,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Nike Waffle Debut",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/736x/66/d0/1e/66d01e4ba2973562a4985ced5d15e5d2.jpg",
+    "variants": [
+      {
+        "id": "14-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 37,
+        "price": 139.99
+      },
+      {
+        "id": "14-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 40,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Nike Air Max Bliss",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/8e/d9/04/8ed90405f967447255397344194141b7.jpg",
+    "variants": [
+      {
+        "id": "15-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 41,
+        "price": 129.99
+      },
+      {
+        "id": "15-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 36,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Nike Zoom Bella 6",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/2f/9f/8a/2f9f8ad39d87781d335c478ca8ae82e3.jpg",
+    "variants": [
+      {
+        "id": "16-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 39,
+        "price": 139.99
+      },
+      {
+        "id": "16-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 38,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Nike Metcon 9",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/b4/4c/78/b44c782394aaf1041d47c5cd2f773958.jpg",
+    "variants": [
+      {
+        "id": "17-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 37,
+        "price": 129.99
+      },
+      {
+        "id": "17-2",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 41,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Nike Gamma Force",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/1200x/60/3c/75/603c750d4372ef1349e5b4e78c76ee7b.jpg",
+    "variants": [
+      {
+        "id": "18-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 40,
+        "price": 119.99
+      },
+      {
+        "id": "18-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 38,
+        "price": 119.99
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Nike V2K Run",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/a3/81/09/a38109f80f6b522d08e19c70347e3717.jpg",
+    "variants": [
+      {
+        "id": "19-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 40,
+        "price": 139.99
+      },
+      {
+        "id": "19-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 39,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Nike TC 7900",
+    "brand": "Nike",
+    "category": "Women",
+    "description": "Lightweight comfort and everyday style tuned for her.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/1200x/87/3e/17/873e17f3c3c754cdf894570d10c6bc09.jpg",
+    "variants": [
+      {
+        "id": "20-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 41,
+        "price": 119.99
+      },
+      {
+        "id": "20-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 36,
+        "price": 119.99
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Nike Air Force 1 '07",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/736x/71/86/cd/7186cdaf2df9422e566420e4055f53b3.jpg",
+    "variants": [
+      {
+        "id": "21-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 41,
+        "price": 129.99
+      },
+      {
+        "id": "21-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 42,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Nike Air Max Plus",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 149.99,
+    "image": "https://i.pinimg.com/1200x/1b/31/d8/1b31d8197156193cd1bedb0d5db29f6d.jpg",
+    "variants": [
+      {
+        "id": "22-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 45,
+        "price": 149.99
+      },
+      {
+        "id": "22-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 43,
+        "price": 149.99
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Nike Air Max 95",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/1a/77/61/1a7761b2a53db3fbde080268723f3d7a.jpg",
+    "variants": [
+      {
+        "id": "23-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 42,
+        "price": 129.99
+      },
+      {
+        "id": "23-2",
+        "colorName": "University Red",
+        "colorHex": "#b91c1c",
+        "size": 41,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Nike Air Max 97",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 149.99,
+    "image": "https://i.pinimg.com/1200x/64/5e/e8/645ee89a877ddb826e8900ef8980a99e.jpg",
+    "variants": [
+      {
+        "id": "24-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 43,
+        "price": 149.99
+      },
+      {
+        "id": "24-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 41,
+        "price": 149.99
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Nike Dunk Low Retro",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/736x/27/1e/e6/271ee6db61e5a5aa244623f5d7f118ae.jpg", 
+    "variants": [
+      {
+        "id": "25-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 44,
+        "price": 119.99
+      },
+      {
+        "id": "25-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 42,
+        "price": 119.99
+      }
+    ]
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": 26,
+    "name": "Nike Blazer Mid '77 Vintage",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/1200x/1d/c0/df/1dc0dfeefb6bcc63cad5f55b2dec33a0.jpg",
+    "variants": [
+      {
+        "id": "26-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 43,
+        "price": 119.99
+      },
+      {
+        "id": "26-2",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 41,
+        "price": 119.99
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Nike ZoomX Vaporfly 3",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/ee/6c/54/ee6c542d102afbf4a3896f78b1ca8ec1.jpg",
+    "variants": [
+      {
+        "id": "27-1",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 44,
+        "price": 139.99
+      },
+      {
+        "id": "27-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 45,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Nike Pegasus Trail 5",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/d0/c6/2d/d0c62d2fe1c03487e0dab5eea5176d8b.jpg",
+    "variants": [
+      {
+        "id": "28-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 45,
+        "price": 129.99
+      },
+      {
+        "id": "28-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 40,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Nike InfinityRN 4",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/25/15/71/251571272c0ba682dc8ab630f56963cf.jpg",
+    "variants": [
+      {
+        "id": "29-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 41,
+        "price": 139.99
+      },
+      {
+        "id": "29-2",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 44,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Nike Metcon 9",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/1200x/f7/ba/6f/f7ba6fb12344f36a102cc27221c2acbb.jpg",
+    "variants": [
+      {
+        "id": "30-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 44,
+        "price": 129.99
+      },
+      {
+        "id": "30-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 42,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Nike Zoom Fly 6",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/1200x/4d/f6/d9/4df6d9b4afa06d9896e8c0e55ecf1117.jpg",
+    "variants": [
+      {
+        "id": "31-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 43,
+        "price": 139.99
+      },
+      {
+        "id": "31-2",
+        "colorName": "University Red",
+        "colorHex": "#b91c1c",
+        "size": 42,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Nike Vomero 17",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 149.99,
+    "image": "https://i.pinimg.com/1200x/34/a4/8a/34a48ab1fe7d6a8b5ae1585fc7cae2cb.jpg",
+    "variants": [
+      {
+        "id": "32-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 45,
+        "price": 149.99
+      },
+      {
+        "id": "32-2",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 43,
+        "price": 149.99
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Nike GT Cut 3",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://i.pinimg.com/736x/5d/e4/0c/5de40c7ff5d98f8cb2a187c591631162.jpg",
+    "variants": [
+      {
+        "id": "33-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 42,
+        "price": 129.99
+      },
+      {
+        "id": "33-2",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 44,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Nike Ja 1",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 139.99,
+    "image": "https://i.pinimg.com/736x/d5/42/64/d54264d8337bb54e2dab9cac19891573.jpg",
+    "variants": [
+      {
+        "id": "34-1",
+        "colorName": "University Red",
+        "colorHex": "#b91c1c",
+        "size": 41,
+        "price": 139.99
+      },
+      {
+        "id": "34-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 45,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Nike LeBron Witness 8",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 149.99,
+    "image": "https://i.pinimg.com/1200x/26/fe/3e/26fe3e84b2717ac556c572a598b8f1c9.jpg",
+    "variants": [
+      {
+        "id": "35-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 45,
+        "price": 149.99
+      },
+      {
+        "id": "35-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 42,
+        "price": 149.99
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Nike Giannis Immortality 3",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/1200x/5e/94/1e/5e941e0b7bd1b5760f411a11c42d9f57.jpg",
+    "variants": [
+      {
+        "id": "36-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 42,
+        "price": 119.99
+      },
+      {
+        "id": "36-2",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 40,
+        "price": 119.99
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Nike Kyrie Low",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 119.99,
+    "image": "https://i.pinimg.com/1200x/b1/6c/e7/b16ce7299f04da0f0816c15ad2993fbf.jpgr",
+    "variants": [
+      {
+        "id": "37-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 43,
+        "price": 119.99
+      },
+      {
+        "id": "37-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 41,
+        "price": 119.99
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Nike SuperRep Go 4",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://images.pexels.com/photos/1032487/pexels-photo-1032487.jpeg",
+    "variants": [
+      {
+        "id": "38-1",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 44,
+        "price": 129.99
+      },
+      {
+        "id": "38-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 40,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Nike Structure 25",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 129.99,
+    "image": "https://images.pexels.com/photos/1032497/pexels-photo-1032497.jpeg",
+    "variants": [
+      {
+        "id": "39-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 41,
+        "price": 129.99
+      },
+      {
+        "id": "39-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 44,
+        "price": 129.99
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Nike TC 8900",
+    "brand": "Nike",
+    "category": "Men",
+    "description": "Performance cushioning built for everyday hustle.",
+    "basePrice": 139.99,
+    "image": "https://images.pexels.com/photos/1032507/pexels-photo-1032507.jpeg",
+    "variants": [
+      {
+        "id": "40-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 42,
+        "price": 139.99
+      },
+      {
+        "id": "40-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 45,
+        "price": 139.99
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Nike Flex Runner 2",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 59.99,
+    "image": "https://images.pexels.com/photos/1032517/pexels-photo-1032517.jpeg",
+    "variants": [
+      {
+        "id": "41-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 34,
+        "price": 59.99
+      },
+      {
+        "id": "41-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 32,
+        "price": 59.99
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Nike Revolution 7",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 69.99,
+    "image": "https://images.pexels.com/photos/1032527/pexels-photo-1032527.jpeg",
+    "variants": [
+      {
+        "id": "42-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 36,
+        "price": 69.99
+      },
+      {
+        "id": "42-2",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 32,
+        "price": 69.99
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Nike Team Hustle D 11",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 79.99,
+    "image": "https://images.pexels.com/photos/1032537/pexels-photo-1032537.jpeg",
+    "variants": [
+      {
+        "id": "43-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 32,
+        "price": 79.99
+      },
+      {
+        "id": "43-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 36,
+        "price": 79.99
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Nike Court Borough Low 2",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 69.99,
+    "image": "https://images.pexels.com/photos/1032547/pexels-photo-1032547.jpeg",
+    "variants": [
+      {
+        "id": "44-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 34,
+        "price": 69.99
+      },
+      {
+        "id": "44-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 33,
+        "price": 69.99
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Nike Air Force 1 LE",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 79.99,
+    "image": "https://images.pexels.com/photos/1032557/pexels-photo-1032557.jpeg",
+    "variants": [
+      {
+        "id": "45-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 36,
+        "price": 79.99
+      },
+      {
+        "id": "45-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 33,
+        "price": 79.99
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Nike Air Max 1 EasyOn",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 89.99,
+    "image": "https://images.pexels.com/photos/1032567/pexels-photo-1032567.jpeg",
+    "variants": [
+      {
+        "id": "46-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 35,
+        "price": 89.99
+      },
+      {
+        "id": "46-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 32,
+        "price": 89.99
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Nike Dynamo Go",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 69.99,
+    "image": "https://images.pexels.com/photos/1032577/pexels-photo-1032577.jpeg",
+    "variants": [
+      {
+        "id": "47-1",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 32,
+        "price": 69.99
+      },
+      {
+        "id": "47-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 34,
+        "price": 69.99
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Nike Sunray Protect 3",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 59.99,
+    "image": "https://images.pexels.com/photos/1032587/pexels-photo-1032587.jpeg",
+    "variants": [
+      {
+        "id": "48-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 33,
+        "price": 59.99
+      },
+      {
+        "id": "48-2",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 32,
+        "price": 59.99
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Nike Downshifter 13",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 69.99,
+    "image": "https://images.pexels.com/photos/1032597/pexels-photo-1032597.jpeg",
+    "variants": [
+      {
+        "id": "49-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 36,
+        "price": 69.99
+      },
+      {
+        "id": "49-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 34,
+        "price": 69.99
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Nike Star Runner 4",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 59.99,
+    "image": "https://images.pexels.com/photos/1032607/pexels-photo-1032607.jpeg",
+    "variants": [
+      {
+        "id": "50-1",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 32,
+        "price": 59.99
+      },
+      {
+        "id": "50-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 35,
+        "price": 59.99
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Nike Blazer Mid EasyOn",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 79.99,
+    "image": "https://images.pexels.com/photos/1032617/pexels-photo-1032617.jpeg",
+    "variants": [
+      {
+        "id": "51-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 34,
+        "price": 79.99
+      },
+      {
+        "id": "51-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 36,
+        "price": 79.99
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Nike Dunk Low SE",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 79.99,
+    "image": "https://images.pexels.com/photos/1032627/pexels-photo-1032627.jpeg",
+    "variants": [
+      {
+        "id": "52-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 35,
+        "price": 79.99
+      },
+      {
+        "id": "52-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 33,
+        "price": 79.99
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Nike Court Legacy Canvas",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 69.99,
+    "image": "https://images.pexels.com/photos/1032637/pexels-photo-1032637.jpeg",
+    "variants": [
+      {
+        "id": "53-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 34,
+        "price": 69.99
+      },
+      {
+        "id": "53-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 32,
+        "price": 69.99
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Nike Air Max 90 LTR",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 89.99,
+    "image": "https://images.pexels.com/photos/1032647/pexels-photo-1032647.jpeg",
+    "variants": [
+      {
+        "id": "54-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 36,
+        "price": 89.99
+      },
+      {
+        "id": "54-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 35,
+        "price": 89.99
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Nike Impact 4",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 79.99,
+    "image": "https://images.pexels.com/photos/1032657/pexels-photo-1032657.jpeg",
+    "variants": [
+      {
+        "id": "55-1",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 33,
+        "price": 79.99
+      },
+      {
+        "id": "55-2",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 32,
+        "price": 79.99
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Nike Play Pack Runner",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 69.99,
+    "image": "https://images.pexels.com/photos/1032667/pexels-photo-1032667.jpeg",
+    "variants": [
+      {
+        "id": "56-1",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 34,
+        "price": 69.99
+      },
+      {
+        "id": "56-2",
+        "colorName": "Volt",
+        "colorHex": "#bef264",
+        "size": 33,
+        "price": 69.99
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Nike Future Court",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 79.99,
+    "image": "https://images.pexels.com/photos/1032677/pexels-photo-1032677.jpeg",
+    "variants": [
+      {
+        "id": "57-1",
+        "colorName": "Black/White",
+        "colorHex": "#111827",
+        "size": 36,
+        "price": 79.99
+      },
+      {
+        "id": "57-2",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 35,
+        "price": 79.99
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Nike Little Rift",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 59.99,
+    "image": "https://images.pexels.com/photos/1032687/pexels-photo-1032687.jpeg",
+    "variants": [
+      {
+        "id": "58-1",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 33,
+        "price": 59.99
+      },
+      {
+        "id": "58-2",
+        "colorName": "Triple White",
+        "colorHex": "#f9fafb",
+        "size": 32,
+        "price": 59.99
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Nike Air Max Tiny",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 89.99,
+    "image": "https://images.pexels.com/photos/1032697/pexels-photo-1032697.jpeg",
+    "variants": [
+      {
+        "id": "59-1",
+        "colorName": "Sail/Cream",
+        "colorHex": "#e5e5e5",
+        "size": 36,
+        "price": 89.99
+      },
+      {
+        "id": "59-2",
+        "colorName": "Game Royal",
+        "colorHex": "#1d4ed8",
+        "size": 34,
+        "price": 89.99
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Nike Easy Flex",
+    "brand": "Nike",
+    "category": "Kids",
+    "description": "Soft, flexible comfort made for all-day play.",
+    "basePrice": 59.99,
+    "image": "https://images.pexels.com/photos/1032707/pexels-photo-1032707.jpeg",
+    "variants": [
+      {
+        "id": "60-1",
+        "colorName": "White/Black",
+        "colorHex": "#f5f5f5",
+        "size": 34,
+        "price": 59.99
+      },
+      {
+        "id": "60-2",
+        "colorName": "Pink Foam",
+        "colorHex": "#f9a8d4",
+        "size": 32,
+        "price": 59.99
+      }
+    ]
+  }
+]
